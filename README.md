@@ -21,7 +21,7 @@
 
 ---
 
-<h3 align="center">Versão 1.2.0</h3>
+<h3 align="center">Versão 1.3.0</h3>
 
 ## 🎥 Sobre o projeto
 
@@ -69,6 +69,12 @@ Os perfis são formatos de criação, não garantias de aceitação ou de resolu
 7. Consulte Movies/RecordScreen no gerenciador de arquivos.
 
 O APK é assinado em modo de desenvolvimento. O AAB não é instalável diretamente e exige assinatura apropriada para distribuição na Google Play. Atualizações podem exigir reinstalação caso a chave de desenvolvimento mude.
+
+## 🛡️ Instalação e autorizações seguras
+
+Baixe somente os arquivos da seção Releases oficial. O Android verifica a assinatura do APK e o Play Protect pode realizar uma análise adicional. Mantenha o Play Protect ativo. A compilação publica SHA256SUMS.txt para conferência de integridade e informações do certificado do APK. Isso não equivale a uma certificação antivírus ou aprovação da Google Play.
+
+Na primeira abertura, leia o aviso de privacidade e aceite ou cancele. A central de segurança mostra o estado de cada autorização. Sobreposição e acessibilidade são opcionais; a captura exige confirmação no diálogo oficial a cada sessão. O aplicativo requer notificações habilitadas para oferecer um controle de parada visível. A permissão RECORD_AUDIO é solicitada apenas para captura de áudio interno. A opção Revogar autorização local e parar encerra os serviços; permissões do sistema podem ser retiradas nas configurações do Android. Não há permissão INTERNET no manifesto.
 
 ## 🎛️ Controle por volume
 
