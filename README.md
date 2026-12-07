@@ -21,7 +21,7 @@
 
 ---
 
-<h3 align="center">Versão 1.3.0</h3>
+<h3 align="center">Versão 1.4.0</h3>
 
 ## 🎥 Sobre o projeto
 
@@ -34,7 +34,7 @@ O **RecordScreen** é um gravador de tela nativo para Android, inspirado na prat
 - [x] Seleção de 30 ou 60 FPS, sujeita ao codificador.
 - [x] Formatos horizontal, vertical, quadrado e retrato para redes sociais.
 - [x] Controle flutuante ocultado durante a gravação e restaurado após salvar.
-- [x] Atalhos opcionais Volume + (iniciar) e Volume − (parar e salvar), mediante autorização de acessibilidade.
+- [x] Controle de parada pela notificação, sem serviço de acessibilidade.
 - [x] Cronômetro na notificação durante a captura.
 - [x] Contagem regressiva animada e configurável de 1 a 30 segundos.
 - [x] Opção de desativar a espera.
@@ -65,20 +65,20 @@ Os perfis são formatos de criação, não garantias de aceitação ou de resolu
 3. Abra o aplicativo e configure resolução, FPS, formato, áudio e contagem regressiva.
 4. Autorize a sobreposição e ative o botão flutuante.
 5. Toque em REC e confirme a captura pelo Android.
-6. Toque novamente para parar ou arraste até o X.
+6. Use Parar e salvar na notificação ou na tela do aplicativo.
 7. Consulte Movies/RecordScreen no gerenciador de arquivos.
 
 O APK é assinado em modo de desenvolvimento. O AAB não é instalável diretamente e exige assinatura apropriada para distribuição na Google Play. Atualizações podem exigir reinstalação caso a chave de desenvolvimento mude.
 
 ## 🛡️ Instalação e autorizações seguras
 
-Baixe somente os arquivos da seção Releases oficial. O Android verifica a assinatura do APK e o Play Protect pode realizar uma análise adicional. Mantenha o Play Protect ativo. A compilação publica SHA256SUMS.txt para conferência de integridade e informações do certificado do APK. Isso não equivale a uma certificação antivírus ou aprovação da Google Play.
+Baixe somente a versão 1.4.0 ou posterior da seção Releases oficial. As versões 1.2.0 e 1.3.0 declaravam um serviço de acessibilidade removido nesta atualização. O Android verifica a assinatura do APK e o Play Protect pode realizar uma análise adicional. Mantenha o Play Protect ativo. A compilação publica SHA256SUMS.txt para conferência de integridade e informações do certificado do APK. Isso não equivale a uma certificação antivírus ou aprovação da Google Play.
 
-Na primeira abertura, leia o aviso de privacidade e aceite ou cancele. A central de segurança mostra o estado de cada autorização. Sobreposição e acessibilidade são opcionais; a captura exige confirmação no diálogo oficial a cada sessão. O aplicativo requer notificações habilitadas para oferecer um controle de parada visível. A permissão RECORD_AUDIO é solicitada apenas para captura de áudio interno. A opção Revogar autorização local e parar encerra os serviços; permissões do sistema podem ser retiradas nas configurações do Android. Não há permissão INTERNET no manifesto.
+Na primeira abertura, leia o aviso de privacidade e aceite ou cancele. A central de segurança mostra o estado de cada autorização. A sobreposição é opcional; a captura exige confirmação no diálogo oficial a cada sessão. O aplicativo requer notificações habilitadas para oferecer um controle de parada visível. A permissão RECORD_AUDIO é solicitada apenas para captura de áudio interno. A opção Revogar autorização local e parar encerra os serviços; permissões do sistema podem ser retiradas nas configurações do Android. Não há permissão INTERNET no manifesto.
 
-## 🎛️ Controle por volume
+## 🎛️ Controle seguro
 
-Ative a opção Volume + REC / Volume − STOP e autorize o serviço RecordScreen nas configurações de acessibilidade do Android. Ative o botão flutuante. Os atalhos funcionam enquanto o controle estiver ativo; fora desse modo o volume permanece normal. Volume + solicita a autorização de compartilhamento exigida pelo Android a cada nova sessão. Volume − encerra a gravação, salva um MP4 em Movies/RecordScreen e restaura o botão. O cronômetro fica na notificação, que também oferece Parar e salvar. Não há leitura de textos ou conteúdo de janelas pelo serviço de acessibilidade. A função depende de o Android entregar os eventos de tecla ao serviço.
+A versão 1.4.0 remove o serviço de acessibilidade e os atalhos globais de volume. Inicie pelo botão flutuante e pare pela notificação Parar e salvar ou pela tela do aplicativo. Os botões de volume mantêm a função original. Não desative o Play Protect. Caso a versão atual continue bloqueada, solicite revisão à Google.
 
 ## 🖥️ Compilação
 
