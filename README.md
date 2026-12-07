@@ -21,7 +21,7 @@
 
 ---
 
-<h3 align="center">Versão 1.1.0</h3>
+<h3 align="center">Versão 1.2.0</h3>
 
 ## 🎥 Sobre o projeto
 
@@ -33,7 +33,9 @@ O **RecordScreen** é um gravador de tela nativo para Android, inspirado na prat
 - [x] Resoluções HD, Full HD e QHD (2K, no sentido comercial de 1440p).
 - [x] Seleção de 30 ou 60 FPS, sujeita ao codificador.
 - [x] Formatos horizontal, vertical, quadrado e retrato para redes sociais.
-- [x] Controle flutuante com cronômetro de gravação.
+- [x] Controle flutuante ocultado durante a gravação e restaurado após salvar.
+- [x] Atalhos opcionais Volume + (iniciar) e Volume − (parar e salvar), mediante autorização de acessibilidade.
+- [x] Cronômetro na notificação durante a captura.
 - [x] Contagem regressiva animada e configurável de 1 a 30 segundos.
 - [x] Opção de desativar a espera.
 - [x] Arrastar o controle até o X para fechar e encerrar a captura.
@@ -67,6 +69,10 @@ Os perfis são formatos de criação, não garantias de aceitação ou de resolu
 7. Consulte Movies/RecordScreen no gerenciador de arquivos.
 
 O APK é assinado em modo de desenvolvimento. O AAB não é instalável diretamente e exige assinatura apropriada para distribuição na Google Play. Atualizações podem exigir reinstalação caso a chave de desenvolvimento mude.
+
+## 🎛️ Controle por volume
+
+Ative a opção Volume + REC / Volume − STOP e autorize o serviço RecordScreen nas configurações de acessibilidade do Android. Ative o botão flutuante. Os atalhos funcionam enquanto o controle estiver ativo; fora desse modo o volume permanece normal. Volume + solicita a autorização de compartilhamento exigida pelo Android a cada nova sessão. Volume − encerra a gravação, salva um MP4 em Movies/RecordScreen e restaura o botão. O cronômetro fica na notificação, que também oferece Parar e salvar. Não há leitura de textos ou conteúdo de janelas pelo serviço de acessibilidade. A função depende de o Android entregar os eventos de tecla ao serviço.
 
 ## 🖥️ Compilação
 
@@ -102,7 +108,7 @@ recordscreen/
 
 ## 🔐 Privacidade e compatibilidade
 
-A captura utiliza autorização explícita do Android e não seleciona o microfone como fonte. Conteúdo protegido pode bloquear a captura. A gravação é local. O botão flutuante pode aparecer no vídeo. Rotação, sincronização audiovisual, margens e desempenho em 60 FPS ainda exigem testes em aparelhos reais. Use apenas conteúdo que tenha autorização para gravar.
+A captura utiliza autorização explícita do Android e não seleciona o microfone como fonte. Conteúdo protegido pode bloquear a captura. A gravação é local. O botão flutuante é ocultado antes de iniciar a captura; o comportamento deve ser validado em aparelhos reais. Rotação, sincronização audiovisual, margens e desempenho em 60 FPS ainda exigem testes em aparelhos reais. Use apenas conteúdo que tenha autorização para gravar.
 
 ## 🤝 Contribuições
 
